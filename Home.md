@@ -4,6 +4,9 @@ SGAME FrameWork Instruction
 
 * [ **客户端功能**](https://github.com/nmsoccer/sgame/wiki/GameCli)   
 专门对client/game_cli.go里相应的功能进行说明，包括模拟注册、登陆、登出等，主要说明与SGAME的数据交互与API调用  
+
+* [ **新建进程1**](https://github.com/nmsoccer/sgame/wiki/new_process_1)  
+这里以加入disp_serv为例，来说明底层通信组件不停机更新建立链路和使用SGAME框架来编写新进程的基本步骤  
  
 * [ **性能测试** ](https://github.com/nmsoccer/sgame/wiki/PressTest)  
 通过client/press.go对SGAME的登陆流程进行一个简单的压测
