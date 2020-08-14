@@ -190,11 +190,11 @@ pconfig.NetLog.Log("|" , log_content)
 然后使用nc工具监听于8000或8001端口，再使用客户端登陆sgame/client: `` ./game_cli -m 2 -p 18909 -c "login cs xxx" ``
 ```
 nc -lu 8000
-2020-08-14 16:48:39|20001|logic_serv-1|LoginFlow|10002|cs|shenzhen|1597394919
-2020-08-14 16:48:50|20001|logic_serv-1|LogoutFlow|10002|cs|4|1597394930
+2020-08-14 18:48:39|20001|logic_serv-1|LoginFlow|10002|cs|shenzhen|1597402119
+2020-08-14 18:48:50|20001|logic_serv-1|LogoutFlow|10002|cs|4|1597402130
 
 nc -lu 8001
-2020-08-14 16:48:39|20001|logic_serv-1|LoginFlow|10002|cs|shenzhen|1597394919
-2020-08-14 16:48:50|20001|logic_serv-1|LogoutFlow|10002|cs|4|1597394930
+2020-08-14 18:48:39|20001|logic_serv-1|LoginFlow|10002|cs|shenzhen|1597394919
+2020-08-14 18:48:50|20001|logic_serv-1|LogoutFlow|10002|cs|4|1597402130
 
 ```
