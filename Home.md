@@ -13,6 +13,9 @@ SGAME FrameWork Instruction
 
 * [ **新加进程2**](https://github.com/nmsoccer/sgame/wiki/new_process_2)  
 接上
+
+* [ **页面管理**](https://github.com/nmsoccer/sgame/wiki/manager)  
+提供了对页面管理端的各项说明  
  
 * [ **性能测试** ](https://github.com/nmsoccer/sgame/wiki/PressTest)  
 通过client/press.go对SGAME的登陆流程进行一个简单的压测
