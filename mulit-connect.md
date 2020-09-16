@@ -11,6 +11,8 @@
   ```
   ....
   "zlib_on":0,
+  "valid_conn":0,
+  "enc_type":0,
   ....
   ```
   然后重新拉起connect_serv或者直接重新加载配置即可
