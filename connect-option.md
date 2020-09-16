@@ -184,9 +184,9 @@ conn_serv.tmpl模板包含一些连接配置，这里将主要的进行说明：
 
   * 服务器日志：
   ```
-  [2020-09-16 16:51:17.090 info] <tcp_client.handle_spec_pkg> pkg option:2 [valid] key:
-  [2020-09-16 16:51:17.093 debug] <tcp_client.send> send pkg:1 idx:0
-  [2020-09-16 16:51:17.107 info] <tcp_client.handle_spec_pkg> pkg option:3 [rsa_nego]
-  [2020-09-16 16:51:17.108 info] <tcp_client.handle_spec_pkg> accept des key:[49 50 51 52 53 54 55 56] c_key:19192432321506
+  [2020-xx-xx 16:51:17.090 info] <tcp_client.handle_spec_pkg> pkg option:2 [valid] key:
+  [2020-xx-xx 16:51:17.093 debug] <tcp_client.send> send pkg:1 idx:0
+  [2020-xx-xx 16:51:17.107 info] <tcp_client.handle_spec_pkg> pkg option:3 [rsa_nego]
+  [2020-xx-xx 16:51:17.108 info] <tcp_client.handle_spec_pkg> accept des key:[49 50 51 52 53 54 55 56] c_key:19192432321506
   ```
   表示收获了DES密钥可以后续通信鸟
