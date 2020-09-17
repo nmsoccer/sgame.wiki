@@ -7,11 +7,11 @@
 * sgame/client/ 目录提供了上述几种语言编写的简单客户端，用于具体数据的打解包演示和连接测试，具体见下  
 
 ### 基本说明  
-* 测试时需要关闭connect_serv的字符串压缩zlib_on,关闭连接认证valid_conn，关闭连接加密enc_type选项，这样可以方便直接处理json字串。配置文件位于connect_serv文件所在目录的conf/connect_serv.json:  
+* 测试时需要关闭connect_serv的字符串压缩zlib_on,关闭连接加密enc_type选项，这样可以方便直接处理json字串。配置文件位于connect_serv文件所在目录的conf/connect_serv.json:  
   ```
   ....
   "zlib_on":0,
-  "valid_conn":0,
+  "valid_conn":1,
   "enc_type":0,
   ....
   ```
