@@ -1,13 +1,14 @@
 SGAME FrameWork Instruction  
 
-* [ **连接选项**](https://github.com/nmsoccer/sgame/wiki/connect-option)  
-对连接服务器的配置项进行说明，并着重介绍了连接认证和连接加密选项  
 
 * [ **多语言接入**](https://github.com/nmsoccer/sgame/wiki/mulit-connect)  
 对用不同语言使用相应的协议API与SGAME服务器框架进行通信的说明，同时包含对应的简单客户端代码  
 
 * [ **客户端功能**](https://github.com/nmsoccer/sgame/wiki/GameCli)   
-专门对client/game_cli.go里相应的功能进行说明，包括模拟注册、登陆、登出等，主要说明与SGAME的数据交互与API调用  
+专门对client/game_cli.go里相应的功能进行说明，包括模拟注册、登陆、登出等，主要说明与SGAME的数据交互与API调用
+
+* [ **连接选项**](https://github.com/nmsoccer/sgame/wiki/connect-option)  
+对连接服务器的配置项进行说明，并着重介绍了连接认证和连接加密选项   
 
 * [ **日志系统**](https://github.com/nmsoccer/sgame/wiki/log-sys)  
 对SGAME服务框架所使用的日志系统进行说明，并提供实际的使用方法
