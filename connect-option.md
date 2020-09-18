@@ -35,8 +35,8 @@ conn_serv.tmpl模板包含一些连接配置，这里将主要的进行说明：
       pkg_buff := make([]byte , 128)
       pkg_len := lnet.PackPkg(pkg_buff , []byte(lnet.CONN_VALID_KEY) , lnet.PKG_OP_VALID)
       if pkg_len <= 0 {
-	fmt.Printf("valid connection pack failed! pkg_len:%d\n" , pkg_len)
-	return false
+        fmt.Printf("valid connection pack failed! pkg_len:%d\n" , pkg_len)
+        return false
       }
       ...   
   ```
@@ -49,10 +49,10 @@ conn_serv.tmpl模板包含一些连接配置，这里将主要的进行说明：
       pkg_option := lnet.PkgOption(tag)
       switch pkg_option {
       case lnet.PKG_OP_ECHO:
-	v_print("%s echo pkg! content:%s" , _func_ , string(data))
+        v_print("%s echo pkg! content:%s" , _func_ , string(data))
       case lnet.PKG_OP_VALID:
         enc_type = int8(data[0])
-	v_print("%s valid pkg! enc_type:%d content:%s data:%v\n" , _func_ , enc_type , string(data) , data)
+        v_print("%s valid pkg! enc_type:%d content:%s data:%v\n" , _func_ , enc_type , string(data) , data)
   ```
 
 #### 连接加密
